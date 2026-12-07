@@ -1,7 +1,5 @@
 # FloppyBox.jl
 
-[![CI](https://github.com/edwinb-ai/FloppyBox.jl/actions/workflows/CI.yml/badge.svg)](https://github.com/edwinb-ai/FloppyBox.jl/actions/workflows/CI.yml)
-
 Floppy-box Monte Carlo (FBMC) for hard spheres and additive hard-sphere
 mixtures, as described in
 

@@ -6,7 +6,7 @@ A rewrite of the package for speed, correctness and reuse. It is not
 backwards compatible with v0.1.
 
 Supports Julia 1.10 (LTS) and every later 1.x release; development follows
-the latest stable release, and CI tests both.
+the latest stable release.
 
 ### Breaking changes
 
@@ -70,4 +70,4 @@ the latest stable release, and CI tests both.
 - `read_xyz` to restart from a saved configuration.
 - Explicit `rng` arguments for reproducible, thread-safe runs.
 - Supports any number of species with arbitrary diameters (additive mixtures).
-- GitHub Actions CI and `benchmark/benchmarks.jl`.
+- `benchmark/benchmarks.jl` to measure the time per cycle.
