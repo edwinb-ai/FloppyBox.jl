@@ -19,13 +19,6 @@ values so the particles pack together.
 pkg> add https://github.com/edwinb-ai/FloppyBox.jl
 ```
 
-### Supported Julia versions
-
-FloppyBox supports Julia **1.10 (the LTS release) and every later 1.x
-release** (`julia = "1.10"` in `Project.toml` means `1.10 ≤ version < 2.0`).
-Development follows the latest stable release, and CI runs the tests on both
-the LTS and the latest stable release.
-
 ## Quick start
 
 ```julia
