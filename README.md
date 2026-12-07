@@ -21,7 +21,12 @@ values so the particles pack together.
 pkg> add https://github.com/edwinb-ai/FloppyBox.jl
 ```
 
-Requires Julia 1.10 or newer.
+### Supported Julia versions
+
+FloppyBox supports Julia **1.10 (the LTS release) and every later 1.x
+release** (`julia = "1.10"` in `Project.toml` means `1.10 ≤ version < 2.0`).
+Development follows the latest stable release, and CI runs the tests on both
+the LTS and the latest stable release.
 
 ## Quick start
 
@@ -69,12 +74,13 @@ best = argmax(r -> r[1].packing_fraction, results)
 `final.xyz` and `packing_results.txt`. It has its own environment:
 
 ```sh
-julia --project=scripts -e 'using Pkg; Pkg.instantiate()'
+julia --project=scripts -e 'using Pkg; Pkg.develop(path="."); Pkg.instantiate()'
 julia --project=scripts scripts/fbmc.jl -n 4 --final-pressure 1e4 --seed 1 --pathname out/
 julia --project=scripts scripts/fbmc.jl --help
 ```
 
-(On Julia 1.10, first run `Pkg.develop(path=".")` in the `scripts` environment.)
+The setup line works on every supported Julia version. Run it once from the
+repository root.
 
 ## API overview
 

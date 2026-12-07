@@ -5,6 +5,9 @@
 A rewrite of the package for speed, correctness and reuse. It is not
 backwards compatible with v0.1.
 
+Supports Julia 1.10 (LTS) and every later 1.x release; development follows
+the latest stable release, and CI tests both.
+
 ### Breaking changes
 
 - The package and module are now `FloppyBox` (was `fbmc`), matching the

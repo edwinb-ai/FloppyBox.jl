@@ -22,6 +22,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
+        # Supported: Julia 1.10 (LTS) and later. 'lts' is the current long-term
+        # support release (1.10) and '1' is the latest stable 1.x release.
         version: ['lts', '1']
         os: [ubuntu-latest]
         include:
