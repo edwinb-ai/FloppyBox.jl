@@ -11,3 +11,6 @@
 
 # Ignore Julia files
 Manifest.toml
+
+# Reference papers (not distributed)
+references/
