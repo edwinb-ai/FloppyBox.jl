@@ -1,7 +1,7 @@
 name = "FloppyBox"
 uuid = "8f33c84f-01e3-41d1-a985-ecc84d01b7c2"
 authors = ["Edwin Bedolla <developeredwin@gmail.com>"]
-version = "1.0.0"
+version = "1.0.1"
 
 [deps]
 LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"

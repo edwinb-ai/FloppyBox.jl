@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0.1
+
+- Ignore the local `references/` directory in git. No code changes.
+
 ## v1.0.0
 
 A rewrite of the package for speed, correctness and reuse. It is not
